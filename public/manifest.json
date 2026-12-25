@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "RentEase — Properti Indonesia",
+  "short_name": "RentEase",
+  "description": "Aplikasi penyewaan dan jual-beli properti modern yang nyaman dan terpercaya.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#528B7E",
+  "background_color": "#FAF9F6",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

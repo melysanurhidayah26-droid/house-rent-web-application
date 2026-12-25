@@ -1,0 +1,6 @@
+{
+  "name": "RentEase",
+  "description": "Platform penyewaan dan jual-beli properti modern yang responsif dan siap dikemas menjadi Android APK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
